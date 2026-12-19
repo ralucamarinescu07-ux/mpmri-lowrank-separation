@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mpmri-lowrank-separation"
+version = "0.1.0"
+description = "Separarea componentelor inflamatorii și a leziunilor prostatice în mpMRI: SVD, RPCA, CP, Tucker/HOSVD"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.24"]
+license = { text = "MIT" }
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0", "matplotlib>=3.7"]
+
+[tool.setuptools]
+packages = ["mpmri_separation"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
